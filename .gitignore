@@ -1,0 +1,26 @@
+# Maven / Java
+target/
+*.class
+*.log
+*.tmp
+*.bak
+*.swp
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Eclipse / IntelliJ
+.settings/
+.project/
+.classpath/
+out/
+
+# Database properties which may contain secrets
+src/main/resources/db.properties
+
+# WAR files
+*.war
